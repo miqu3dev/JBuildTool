@@ -1,0 +1,21 @@
+{
+    "src-path": "",
+    "src-code": [],
+    "destination-class-path": "", 
+    "main-class": "",
+
+    "dependencies": {
+        "enable": true,
+
+        "module-path-entry": {
+            "enable": true,
+            "path": [],
+            "add-modules": []
+        },
+
+        "class-path-entry": {
+            "enable": false,
+            "path": []
+        }
+    }
+}
